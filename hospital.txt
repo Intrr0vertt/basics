@@ -1,0 +1,5 @@
+Patient Name: abc
+Patient ID: 22
+Initial Bill: 20000.0
+Action: Payment
+Remaining Bill: 20000.0

@@ -1,0 +1,70 @@
+
+rehman,22
+abc,22
+cde,22
+Name:rehman
+Account Number:1234
+Name:rehman
+Account Number:1234
+Age:22
+Name:rehman
+Account Number:1234
+Age:22
+Balance:200000.0
+Salary:50000.0
+Name:rehman
+Account Number:1234
+Age:22
+Balance:200000.0
+Salary:50000.0
+action:withdrawal
+Name:rehman
+Account Number:12345
+Age:22
+Balance:200000.0
+Salary:50000.0
+action:deposit
+Name:rehman
+Account Number:1234
+Age:22
+Balance:200000.0
+Salary:50000.0
+action:deposit
+Name:rehman
+Account Number:1234
+Age:20
+Balance:200000.0
+Salary:50000.0
+action:deposit
+Name:rehman
+Account Number:12345
+Age:22
+Balance:200000.0
+Salary:50000.0
+action:deposit
+Balance now:220000.0
+Name:rehman
+Account Number:12345
+Age:22
+Balance:20000.0
+Salary:50000.0
+action:deposit
+Name:rehman
+Account Number:1234
+Age:20
+Balance:20000.0
+Salary:2000.0
+action:deposit
+Name:rehman
+Account Number:12345
+Age:22
+Balance:200000.0
+Salary:50000.0
+action:withdrawal
+Name:rehman
+Account Number:1234
+Age:22
+Balance:20000.0
+Salary:5000.0
+action:withdrawal
+Balance now:18000.0
